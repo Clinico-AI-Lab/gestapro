@@ -20,11 +20,11 @@
     "name": "autorot",
     "url": "https://github.com/Clinico-AI-Lab/autorot",
     "default_branch": "main",
-    "pushed_at": "2026-10-20T11:23:07Z",
+    "pushed_at": "2026-12-03T12:36:12Z",
     "languages": {
-      "Python": 462019,
-      "HTML": 50634,
-      "JavaScript": 34626
+      "Python": 473599,
+      "HTML": 50723,
+      "JavaScript": 35329
     },
     "open_issues": 11,
     "open_prs": 0,
@@ -32,11 +32,11 @@
       {
         "login": "BlancaNietoPetinal",
         "avatar_url": "https://avatars.githubusercontent.com/u/26384451?v=4",
-        "contributions": 147,
+        "contributions": 148,
         "html_url": "https://github.com/BlancaNietoPetinal"
       }
     ],
-    "size_kb": 2271,
+    "size_kb": 2337,
     "is_empty": false
   },
   "activity": {
@@ -808,22 +808,31 @@
       },
       {
         "week": 1795910400,
-        "total": 0,
+        "total": 1,
         "days": [
           0,
           0,
           0,
           0,
-          0,
+          1,
           0,
           0
         ],
-        "adds": 0,
-        "dels": 0
+        "adds": 405,
+        "dels": 53
       }
     ]
   },
   "commits": [
+    {
+      "sha": "05bdae772e850c47c3d6d5e16a6e079ed02666cd",
+      "short_sha": "05bdae7",
+      "author": "Blanca",
+      "author_avatar_url": "https://avatars.githubusercontent.com/u/26384451?v=4",
+      "date": "2026-12-03T12:36:09Z",
+      "message": "feat(medicos): read-only access to the full app from /medicos",
+      "url": "https://github.com/Clinico-AI-Lab/autorot/commit/05bdae772e850c47c3d6d5e16a6e079ed02666cd"
+    },
     {
       "sha": "34fc15281118ce0e30709750fbb02ebdfbdc7178",
       "short_sha": "34fc152",
@@ -1084,15 +1093,6 @@
       "date": "2026-06-08T09:33:43Z",
       "message": "feature: allow sending emails to residents",
       "url": "https://github.com/Clinico-AI-Lab/autorot/commit/4e1c3334f0e0be99d60fa0285feea037a50cb610"
-    },
-    {
-      "sha": "ac7dd99939b0137756d774db7d8e9b4e73b42bdb",
-      "short_sha": "ac7dd99",
-      "author": "Blanca",
-      "author_avatar_url": "https://avatars.githubusercontent.com/u/26384451?v=4",
-      "date": "2026-06-08T06:37:00Z",
-      "message": "replace deprecated use_container_width with width across views",
-      "url": "https://github.com/Clinico-AI-Lab/autorot/commit/ac7dd99939b0137756d774db7d8e9b4e73b42bdb"
     }
   ],
   "todos": {
@@ -1101,19 +1101,19 @@
     "done": []
   },
   "churn": {
-    "since": "2025-12-02T09:56:16.932Z",
+    "since": "2025-12-03T14:18:46.542Z",
     "totals": {
-      "files": 89,
-      "commits": 135,
-      "adds": 34566,
-      "dels": 16192
+      "files": 90,
+      "commits": 136,
+      "adds": 34971,
+      "dels": 16245
     },
     "tree": {
       "name": "<root>",
-      "churn": 50758,
-      "adds": 34566,
-      "dels": 16192,
-      "commits": 522,
+      "churn": 51216,
+      "adds": 34971,
+      "dels": 16245,
+      "commits": 536,
       "children": [
         {
           "name": "data",
@@ -1144,10 +1144,10 @@
         },
         {
           "name": "autorot",
-          "churn": 24470,
-          "adds": 17441,
-          "dels": 7029,
-          "commits": 399,
+          "churn": 24860,
+          "adds": 17782,
+          "dels": 7078,
+          "commits": 411,
           "children": [
             {
               "name": "scheduler",
@@ -1358,19 +1358,19 @@
             },
             {
               "name": "views",
-              "churn": 8479,
-              "adds": 6625,
-              "dels": 1854,
-              "commits": 157,
+              "churn": 8702,
+              "adds": 6830,
+              "dels": 1872,
+              "commits": 164,
               "children": [
                 {
                   "name": "management.py",
                   "path": "autorot/views/management.py",
-                  "churn": 2039,
-                  "adds": 1519,
-                  "dels": 520,
-                  "commits": 33,
-                  "last_touched": "2026-08-21T09:05:01.000Z"
+                  "churn": 2141,
+                  "adds": 1616,
+                  "dels": 525,
+                  "commits": 34,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "scheduler_panel.py",
@@ -1384,20 +1384,20 @@
                 {
                   "name": "overview.py",
                   "path": "autorot/views/overview.py",
-                  "churn": 1176,
-                  "adds": 839,
+                  "churn": 1183,
+                  "adds": 846,
                   "dels": 337,
-                  "commits": 28,
-                  "last_touched": "2026-10-20T09:40:14.000Z"
+                  "commits": 29,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "medicos.py",
                   "path": "autorot/views/medicos.py",
-                  "churn": 895,
-                  "adds": 702,
-                  "dels": 193,
-                  "commits": 6,
-                  "last_touched": "2026-09-03T10:55:44.000Z"
+                  "churn": 933,
+                  "adds": 735,
+                  "dels": 198,
+                  "commits": 7,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "export.py",
@@ -1411,20 +1411,20 @@
                 {
                   "name": "medicos_visitantes.py",
                   "path": "autorot/views/medicos_visitantes.py",
-                  "churn": 774,
-                  "adds": 757,
-                  "dels": 17,
-                  "commits": 6,
-                  "last_touched": "2026-09-03T10:55:44.000Z"
+                  "churn": 787,
+                  "adds": 768,
+                  "dels": 19,
+                  "commits": 7,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "restricciones.py",
                   "path": "autorot/views/restricciones.py",
-                  "churn": 510,
-                  "adds": 333,
+                  "churn": 518,
+                  "adds": 341,
                   "dels": 177,
-                  "commits": 7,
-                  "last_touched": "2026-06-25T12:19:49.000Z"
+                  "commits": 8,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "detail.py",
@@ -1456,11 +1456,20 @@
                 {
                   "name": "incidencias.py",
                   "path": "autorot/views/incidencias.py",
-                  "churn": 90,
-                  "adds": 81,
-                  "dels": 9,
-                  "commits": 4,
-                  "last_touched": "2026-06-25T12:19:49.000Z"
+                  "churn": 109,
+                  "adds": 94,
+                  "dels": 15,
+                  "commits": 5,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
+                },
+                {
+                  "name": "_access.py",
+                  "path": "autorot/views/_access.py",
+                  "churn": 36,
+                  "adds": 36,
+                  "dels": 0,
+                  "commits": 1,
+                  "last_touched": "2026-12-03T12:36:09.000Z"
                 },
                 {
                   "name": "_settings.py",
@@ -1485,61 +1494,61 @@
             {
               "name": "store.py",
               "path": "autorot/store.py",
-              "churn": 1561,
-              "adds": 1209,
-              "dels": 352,
-              "commits": 20,
-              "last_touched": "2026-08-21T10:17:24.000Z"
+              "churn": 1636,
+              "adds": 1283,
+              "dels": 353,
+              "commits": 21,
+              "last_touched": "2026-12-03T12:36:09.000Z"
             },
             {
               "name": "components",
-              "churn": 1422,
-              "adds": 1378,
-              "dels": 44,
-              "commits": 20,
+              "churn": 1503,
+              "adds": 1429,
+              "dels": 74,
+              "commits": 23,
               "children": [
                 {
                   "name": "rotation_grid",
-                  "churn": 1421,
-                  "adds": 1377,
-                  "dels": 44,
-                  "commits": 19,
+                  "churn": 1502,
+                  "adds": 1428,
+                  "dels": 74,
+                  "commits": 22,
                   "children": [
                     {
                       "name": "frontend",
-                      "churn": 1355,
-                      "adds": 1311,
-                      "dels": 44,
-                      "commits": 17,
+                      "churn": 1433,
+                      "adds": 1359,
+                      "dels": 74,
+                      "commits": 19,
                       "children": [
                         {
                           "name": "grid.js",
                           "path": "autorot/components/rotation_grid/frontend/grid.js",
-                          "churn": 1025,
-                          "adds": 984,
-                          "dels": 41,
-                          "commits": 11,
-                          "last_touched": "2026-10-20T09:40:14.000Z"
+                          "churn": 1101,
+                          "adds": 1030,
+                          "dels": 71,
+                          "commits": 12,
+                          "last_touched": "2026-12-03T12:36:09.000Z"
                         },
                         {
                           "name": "index.html",
                           "path": "autorot/components/rotation_grid/frontend/index.html",
-                          "churn": 330,
-                          "adds": 327,
+                          "churn": 332,
+                          "adds": 329,
                           "dels": 3,
-                          "commits": 6,
-                          "last_touched": "2026-06-04T10:03:26.000Z"
+                          "commits": 7,
+                          "last_touched": "2026-12-03T12:36:09.000Z"
                         }
                       ]
                     },
                     {
                       "name": "__init__.py",
                       "path": "autorot/components/rotation_grid/__init__.py",
-                      "churn": 66,
-                      "adds": 66,
+                      "churn": 69,
+                      "adds": 69,
                       "dels": 0,
-                      "commits": 2,
-                      "last_touched": "2026-06-01T10:11:44.000Z"
+                      "commits": 3,
+                      "last_touched": "2026-12-03T12:36:09.000Z"
                     }
                   ]
                 },
@@ -1584,11 +1593,11 @@
             {
               "name": "auth.py",
               "path": "autorot/auth.py",
-              "churn": 281,
-              "adds": 249,
+              "churn": 292,
+              "adds": 260,
               "dels": 32,
-              "commits": 5,
-              "last_touched": "2026-08-21T10:17:24.000Z"
+              "commits": 6,
+              "last_touched": "2026-12-03T12:36:09.000Z"
             },
             {
               "name": "models.py",
@@ -1648,10 +1657,10 @@
         },
         {
           "name": "tests",
-          "churn": 4289,
-          "adds": 4240,
+          "churn": 4323,
+          "adds": 4274,
           "dels": 49,
-          "commits": 21,
+          "commits": 22,
           "children": [
             {
               "name": "fixtures",
@@ -1726,6 +1735,15 @@
               "last_touched": "2026-06-04T09:48:21.000Z"
             },
             {
+              "name": "test_auth.py",
+              "path": "tests/test_auth.py",
+              "churn": 147,
+              "adds": 147,
+              "dels": 0,
+              "commits": 2,
+              "last_touched": "2026-12-03T12:36:09.000Z"
+            },
+            {
               "name": "test_invariants.py",
               "path": "tests/test_invariants.py",
               "churn": 147,
@@ -1733,15 +1751,6 @@
               "dels": 2,
               "commits": 2,
               "last_touched": "2026-05-29T12:18:07.000Z"
-            },
-            {
-              "name": "test_auth.py",
-              "path": "tests/test_auth.py",
-              "churn": 113,
-              "adds": 113,
-              "dels": 0,
-              "commits": 1,
-              "last_touched": "2026-08-21T10:17:24.000Z"
             },
             {
               "name": "test_export.py",
@@ -1775,11 +1784,11 @@
         {
           "name": "app.py",
           "path": "app.py",
-          "churn": 1686,
-          "adds": 899,
-          "dels": 787,
-          "commits": 22,
-          "last_touched": "2026-07-01T07:51:41.000Z"
+          "churn": 1720,
+          "adds": 929,
+          "dels": 791,
+          "commits": 23,
+          "last_touched": "2026-12-03T12:36:09.000Z"
         },
         {
           "name": "rules",
@@ -2081,6 +2090,6 @@
       ]
     }
   },
-  "_generated_at": "2026-12-02T09:56:16.932Z",
+  "_generated_at": "2026-12-03T14:18:46.543Z",
   "_warnings": []
 }
