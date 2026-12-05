@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:01:44.405Z",
+  "generated_at": "2026-12-05T23:43:00.030Z",
   "projects": [
     {
       "slug": "activa-ldl-heavy",
@@ -144,7 +144,7 @@
         "typescript",
         "dashboard"
       ],
-      "pushed_at": "2026-12-05T05:37:10Z",
+      "pushed_at": "2026-12-05T15:01:45Z",
       "open_issues": 0,
       "open_prs": 0,
       "languages_top": "TypeScript",
@@ -165,14 +165,14 @@
         20,
         18,
         16,
-        11
+        12
       ],
       "description": "This dashboard. Aggregates GitHub data from Clinico-AI-Lab projects and renders a static site to GitHub Pages. Tracks itself for fun.\n"
     }
   ],
   "totals": {
     "repo_count": 5,
-    "commits_52w": 944,
+    "commits_52w": 945,
     "open_todos": 0,
     "languages": {
       "Python": 1478218,
@@ -316,9 +316,9 @@
         "autorot": 1,
         "ci": 0,
         "emergo": 0,
-        "gestapro": 11
+        "gestapro": 12
       },
-      "total": 12
+      "total": 13
     }
   ],
   "code_flow": [
@@ -585,6 +585,17 @@
   ],
   "recent_activity": [
     {
+      "sha": "a2904cc11e4733c1a1411700048d3b0423f82e53",
+      "short_sha": "a2904cc",
+      "author": "gestapro-bot",
+      "author_avatar_url": null,
+      "date": "2026-12-05T15:01:44Z",
+      "message": "data: refresh 2026-12-05T15:01:44Z",
+      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/a2904cc11e4733c1a1411700048d3b0423f82e53",
+      "project_slug": "gestapro",
+      "project_title": "Gestapro Dashboard"
+    },
+    {
       "sha": "e5cbe216fdbbfc7c6cf4fd7a0ee34f1ece49ae81",
       "short_sha": "e5cbe21",
       "author": "gestapro-bot",
@@ -691,17 +702,6 @@
       "date": "2026-11-29T23:38:10Z",
       "message": "data: refresh 2026-11-29T23:38:10Z",
       "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/cad5d71c396354f5c7468da88b52cef5435b2cb1",
-      "project_slug": "gestapro",
-      "project_title": "Gestapro Dashboard"
-    },
-    {
-      "sha": "0102ed5252f7dee61cd534f93d77962ea6788d59",
-      "short_sha": "0102ed5",
-      "author": "gestapro-bot",
-      "author_avatar_url": null,
-      "date": "2026-11-29T14:54:20Z",
-      "message": "data: refresh 2026-11-29T14:54:20Z",
-      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/0102ed5252f7dee61cd534f93d77962ea6788d59",
       "project_slug": "gestapro",
       "project_title": "Gestapro Dashboard"
     },
