@@ -30,7 +30,7 @@
     "name": "gestapro",
     "url": "https://github.com/Clinico-AI-Lab/gestapro",
     "default_branch": "main",
-    "pushed_at": "2026-12-07T18:07:20Z",
+    "pushed_at": "2026-12-08T09:22:39Z",
     "languages": {
       "TypeScript": 48218,
       "Astro": 23346,
@@ -53,7 +53,7 @@
         "html_url": "https://github.com/BlancaNietoPetinal"
       }
     ],
-    "size_kb": 1781,
+    "size_kb": 1787,
     "is_empty": false
   },
   "activity": {
@@ -825,11 +825,11 @@
       },
       {
         "week": 1796515200,
-        "total": 5,
+        "total": 6,
         "days": [
           3,
           2,
-          0,
+          1,
           0,
           0,
           0,
@@ -841,6 +841,15 @@
     ]
   },
   "commits": [
+    {
+      "sha": "78737f3888f0397a490106e0f8bf06844188354c",
+      "short_sha": "78737f3",
+      "author": "gestapro-bot",
+      "author_avatar_url": null,
+      "date": "2026-12-08T09:22:38Z",
+      "message": "data: refresh 2026-12-08T09:22:38Z",
+      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/78737f3888f0397a490106e0f8bf06844188354c"
+    },
     {
       "sha": "36e7ee290ee07214249c8b49c36dc11468a5d0ec",
       "short_sha": "36e7ee2",
@@ -1101,15 +1110,6 @@
       "date": "2026-11-24T03:43:00Z",
       "message": "data: refresh 2026-11-24T03:43:00Z",
       "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/8b529e01d44e1bd934737e71b43589eee77c6253"
-    },
-    {
-      "sha": "b96dfcd12da41b9defe4cae534f935cfb6de825b",
-      "short_sha": "b96dfcd",
-      "author": "gestapro-bot",
-      "author_avatar_url": null,
-      "date": "2026-11-23T17:03:50Z",
-      "message": "data: refresh 2026-11-23T17:03:50Z",
-      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/b96dfcd12da41b9defe4cae534f935cfb6de825b"
     }
   ],
   "todos": {
@@ -1118,6 +1118,6 @@
     "done": []
   },
   "churn": null,
-  "_generated_at": "2026-12-08T09:22:38.444Z",
+  "_generated_at": "2026-12-08T22:57:14.828Z",
   "_warnings": []
 }
