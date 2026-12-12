@@ -30,7 +30,7 @@
     "name": "gestapro",
     "url": "https://github.com/Clinico-AI-Lab/gestapro",
     "default_branch": "main",
-    "pushed_at": "2026-12-10T21:47:21Z",
+    "pushed_at": "2026-12-11T13:10:10Z",
     "languages": {
       "TypeScript": 48218,
       "Astro": 23346,
@@ -53,7 +53,7 @@
         "html_url": "https://github.com/BlancaNietoPetinal"
       }
     ],
-    "size_kb": 1800,
+    "size_kb": 1804,
     "is_empty": false
   },
   "activity": {
@@ -825,14 +825,14 @@
       },
       {
         "week": 1796515200,
-        "total": 10,
+        "total": 11,
         "days": [
           3,
           2,
           2,
           1,
           2,
-          0,
+          1,
           0
         ],
         "adds": 0,
@@ -841,6 +841,15 @@
     ]
   },
   "commits": [
+    {
+      "sha": "2bc588d763e6f70fa62fc3d9e6c95fb9adde103e",
+      "short_sha": "2bc588d",
+      "author": "gestapro-bot",
+      "author_avatar_url": null,
+      "date": "2026-12-11T13:10:08Z",
+      "message": "data: refresh 2026-12-11T13:10:08Z",
+      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/2bc588d763e6f70fa62fc3d9e6c95fb9adde103e"
+    },
     {
       "sha": "22ed6a8ff2a8b3e10ffc13a8edb4703fc2b8c801",
       "short_sha": "22ed6a8",
@@ -1101,15 +1110,6 @@
       "date": "2026-11-26T16:11:08Z",
       "message": "data: refresh 2026-11-26T16:11:08Z",
       "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/f6dd6876532101df3b5da1200679d843faba92a2"
-    },
-    {
-      "sha": "b2c3a1e8f3ca888c54685e48cfb4c35f209494b9",
-      "short_sha": "b2c3a1e",
-      "author": "gestapro-bot",
-      "author_avatar_url": null,
-      "date": "2026-11-26T01:26:57Z",
-      "message": "data: refresh 2026-11-26T01:26:57Z",
-      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/b2c3a1e8f3ca888c54685e48cfb4c35f209494b9"
     }
   ],
   "todos": {
@@ -1118,6 +1118,6 @@
     "done": []
   },
   "churn": null,
-  "_generated_at": "2026-12-11T13:10:08.779Z",
+  "_generated_at": "2026-12-12T09:03:53.986Z",
   "_warnings": []
 }
