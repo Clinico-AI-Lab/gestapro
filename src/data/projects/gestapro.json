@@ -30,7 +30,7 @@
     "name": "gestapro",
     "url": "https://github.com/Clinico-AI-Lab/gestapro",
     "default_branch": "main",
-    "pushed_at": "2026-12-24T13:04:43Z",
+    "pushed_at": "2026-12-24T22:26:58Z",
     "languages": {
       "TypeScript": 48218,
       "Astro": 23346,
@@ -53,7 +53,7 @@
         "html_url": "https://github.com/BlancaNietoPetinal"
       }
     ],
-    "size_kb": 1892,
+    "size_kb": 1895,
     "is_empty": false
   },
   "activity": {
@@ -825,13 +825,13 @@
       },
       {
         "week": 1797724800,
-        "total": 15,
+        "total": 16,
         "days": [
           4,
           3,
           3,
           3,
-          2,
+          3,
           0,
           0
         ],
@@ -841,6 +841,15 @@
     ]
   },
   "commits": [
+    {
+      "sha": "40c92147e572b9eac03877163ec46f529132d7e4",
+      "short_sha": "40c9214",
+      "author": "gestapro-bot",
+      "author_avatar_url": null,
+      "date": "2026-12-24T22:26:57Z",
+      "message": "data: refresh 2026-12-24T22:26:57Z",
+      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/40c92147e572b9eac03877163ec46f529132d7e4"
+    },
     {
       "sha": "d379ca39e1f48d151761a1a04f2c06a48b421a5c",
       "short_sha": "d379ca3",
@@ -1101,15 +1110,6 @@
       "date": "2026-12-16T05:30:21Z",
       "message": "data: refresh 2026-12-16T05:30:21Z",
       "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/ef416c8e35cb36416e61c878ddc6505453a671e9"
-    },
-    {
-      "sha": "80fd4e328becf3cba818d0696c18aee04d0d8c4c",
-      "short_sha": "80fd4e3",
-      "author": "gestapro-bot",
-      "author_avatar_url": null,
-      "date": "2026-12-15T09:19:33Z",
-      "message": "data: refresh 2026-12-15T09:19:33Z",
-      "url": "https://github.com/Clinico-AI-Lab/gestapro/commit/80fd4e328becf3cba818d0696c18aee04d0d8c4c"
     }
   ],
   "todos": {
@@ -1118,6 +1118,6 @@
     "done": []
   },
   "churn": null,
-  "_generated_at": "2026-12-24T22:26:57.233Z",
+  "_generated_at": "2026-12-25T04:10:25.623Z",
   "_warnings": []
 }
