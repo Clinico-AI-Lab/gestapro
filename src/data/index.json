@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:18:27.912Z",
+  "generated_at": "2026-12-27T03:50:30.850Z",
   "projects": [
     {
       "slug": "activa-ldl-heavy",
@@ -55,7 +55,6 @@
       },
       "sparkline_12w": [
         0,
-        0,
         3,
         0,
         0,
@@ -63,6 +62,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0
@@ -150,16 +150,6 @@
     "dels_52w": 30084
   },
   "weekly_stack": [
-    {
-      "week": 1791072000,
-      "per_project": {
-        "activa-ldl-heavy": 0,
-        "autorot": 0,
-        "ci": 0,
-        "emergo": 0
-      },
-      "total": 0
-    },
     {
       "week": 1791676800,
       "per_project": {
@@ -269,14 +259,19 @@
         "emergo": 0
       },
       "total": 0
+    },
+    {
+      "week": 1798329600,
+      "per_project": {
+        "activa-ldl-heavy": 0,
+        "autorot": 0,
+        "ci": 0,
+        "emergo": 0
+      },
+      "total": 0
     }
   ],
   "code_flow": [
-    {
-      "week": 1766880000,
-      "adds": 0,
-      "dels": 0
-    },
     {
       "week": 1767484800,
       "adds": 0,
@@ -529,6 +524,11 @@
     },
     {
       "week": 1797724800,
+      "adds": 0,
+      "dels": 0
+    },
+    {
+      "week": 1798329600,
       "adds": 0,
       "dels": 0
     }
